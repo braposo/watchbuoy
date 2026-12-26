@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.20.1
+
+No new permissions.
+
+### House rules
+
+- One new rule for every bot: before closing an item whose result is not in use yet, such as recorded, drafted or built but not live, put the next step on a Needs you item, or write on the item that nothing more is planned.
+- Existing installs receive the rule automatically unless `settings.json` could not be read, and you can edit or clear it under **Bots**, **Defaults**.
+
 ## 0.20.0
 
 No new permissions. Boatyard now reads more of your own setup, and each bot's newest chat record, to run the outside check ([what it reads](docs/privacy.md#files-read-and-written)).
